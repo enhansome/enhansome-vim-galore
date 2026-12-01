@@ -21,7 +21,7 @@
                 "open_issues": 5,
                 "owner": "wsdjeg",
                 "repo": "SpaceVim",
-                "stars": 20158,
+                "stars": 20156,
                 "topics": [
                   "neovim",
                   "neovim-plugin",
@@ -85,7 +85,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:19:14.382Z",
+    "last_updated": "2026-12-01T08:56:39.600Z",
     "original_repository_info": {
       "archived": false,
       "description": ":mortar_board: All things Vim!",
