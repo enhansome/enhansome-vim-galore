@@ -21,7 +21,7 @@
                 "open_issues": 5,
                 "owner": "wsdjeg",
                 "repo": "SpaceVim",
-                "stars": 20156,
+                "stars": 20132,
                 "topics": [
                   "neovim",
                   "neovim-plugin",
@@ -45,11 +45,11 @@
                 "id": 619849,
                 "language": "Vim Script",
                 "license": "Apache-2.0",
-                "last_commit": "2026-06-12T05:24:58Z",
+                "last_commit": "2026-12-12T23:57:18Z",
                 "open_issues": 346,
                 "owner": "spf13",
                 "repo": "spf13-vim",
-                "stars": 15462,
+                "stars": 15457,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:18.517Z"
@@ -70,7 +70,7 @@
                 "open_issues": 97,
                 "owner": "carlhuda",
                 "repo": "janus",
-                "stars": 7834,
+                "stars": 7828,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:18.517Z"
@@ -85,7 +85,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T15:36:23.367Z",
+    "last_updated": "2027-01-02T00:46:44.264Z",
     "original_repository_info": {
       "archived": false,
       "description": ":mortar_board: All things Vim!",
@@ -94,10 +94,10 @@
       "language": "Vim script",
       "license": "CC-BY-SA-4.0",
       "last_commit": "2023-12-22T22:15:38Z",
-      "open_issues": 14,
+      "open_issues": 15,
       "owner": "mhinz",
       "repo": "vim-galore",
-      "stars": 18072,
+      "stars": 18093,
       "topics": [
         "awesome",
         "awesome-list",
